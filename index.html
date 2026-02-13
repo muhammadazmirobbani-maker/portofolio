@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Nama Lengkap</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Portfolio</div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">Tentang Saya</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">Skill</a></li>
+                <li class="nav-item"><a href="#experience" class="nav-link">Pengalaman</a></li>
+                <li class="nav-item"><a href="#certificates" class="nav-link">Sertifikat</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Kontak</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="hamburger__bar"></span>
+                <span class="hamburger__bar"></span>
+                <span class="hamburger__bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero__container">
+                <div class="hero__image">
+                    <img src="image.png" alt="Foto Profile" class="hero__photo">
+                </div>
+                <div class="hero__content">
+                    <h1 class="hero__title">Muhammad Azmi Robbani</h1>
+                    <h2 class="hero__subtitle">Siswa Teknik Jaringan Komputer</h2>
+                    <p class="hero__description">Selamat datang di portfolio saya!</p>
+                    <div class="hero__cta">
+                        <a href="#about" class="btn btn--primary">Lihat Selengkapnya</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Tentang Saya</h2>
+            <div class="about__content">
+                <div class="about__info">
+                    <div class="info-item">
+                        <h3 class="info-item__title">Asal Sekolah</h3>
+                        <p class="info-item__text">SMKIT IHSANUL FIKRI MUNGKID</p>
+                    </div>
+                    <div class="info-item">
+                        <h3 class="info-item__title">Tempat, Tanggal Lahir</h3>
+                        <p class="info-item__text">Bekasi, 22 September 2007</p>
+                    </div>
+                </div>
+                <div class="about__description">
+                    <h3 class="about__description-title">Deskripsi Singkat</h3>
+                    <p class="about__description-text">
+                        Saya adalah seorang siswa smk tkj yang passionate di bidang keamanan jaringan 
+                        dan cloud computing. Memiliki pengalaman dalam administrasi jaringan menggunakan Mikrotik dan 
+                        Fortinet, serta aktif dalam pengembangan game dan aplikasi web.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skill / Yang Sudah Dipelajari</h2>
+            <div class="skills__grid">
+                
+                <!-- Mikrotik Skill Card -->
+                <div class="skill-card">
+                    <div class="skill-card__header" onclick="toggleSkill('mikrotik')">
+                        <div class="skill-card__icon">
+                            <i class="fas fa-router"></i>
+                        </div>
+                        <h3 class="skill-card__title">Mikrotik</h3>
+                        <i class="skill-card__toggle fas fa-chevron-down" id="mikrotik-toggle"></i>
+                    </div>
+                    <div class="skill-card__content" id="mikrotik-content">
+                        <div class="skill-bar">
+                            <div class="skill-bar__progress" data-width="85%"></div>
+                        </div>
+                        <div class="skill-details">
+                            <h4>🔧 Kemampuan Mikrotik RouterOS</h4>
+                            <div class="skill-html-content">
+                                <div class="feature-grid">
+                                    <div class="feature-item">
+                                        <i class="fas fa-network-wired"></i>
+                                        <h5>Router Configuration</h5>
+                                        <p>Setup dasar router, IP addressing, static routing</p>
+                                    </div>
+                                    <div class="feature-item">
+                                        <i class="fas fa-shield-alt"></i>
+                                        <h5>Firewall & Security</h5>
+                                        <p>Filter rules, NAT, mangle, port knocking</p>
+                                    </div>
+                                    <div class="feature-item">
+                                        <i class="fas fa-wifi"></i>
+                                        <h5>Hotspot Management</h5>
+                                        <p>User manager, voucher system, bandwidth control</p>
+                                    </div>
+                                    <div class="feature-item">
+                                        <i class="fas fa-chart-line"></i>
+                                        <h5>Queue & Bandwidth</h5>
+                                        <p>PCQ, HTB, bandwidth limitation per user</p>
+                                    </div>
+                                </div>
+                                <div class="project-showcase">
+                                    <h5>📋 Project yang pernah dikerjakan:</h5>
+                                    <ul class="project-list">
+                                        <li>Setup Warnet dengan 50+ client menggunakan RB951Ui-2HnD</li>
+                                        <li>Implementasi Hotspot untuk cafe dengan voucher system</li>
+                                        <li>Load balancing 2 ISP menggunakan PCC method</li>
+                                        <li>VLAN configuration untuk segmentasi network kantor</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fortinet Skill Card -->
+                <div class="skill-card">
+                    <div class="skill-card__header" onclick="toggleSkill('fortinet')">
+                        <div class="skill-card__icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3 class="skill-card__title">Fortinet</h3>
+                        <i class="skill-card__toggle fas fa-chevron-down" id="fortinet-toggle"></i>
+                    </div>
+                    <div class="skill-card__content" id="fortinet-content">
+                        <div class="skill-bar">
+                            <div class="skill-bar__progress" data-width="80%"></div>
+                        </div>
+                        <div class="skill-details">
+                            <h4>🛡️ Fortinet Security Solutions</h4>
+                            <div class="skill-html-content">
+                                <div class="feature-grid">
+                                    <div class="feature-item">
+                                        <i class="fas fa-fire"></i>
+                                        <h5>FortiGate Firewall</h5>
+                                        <p>Policy configuration, UTM features, application control</p>
+                                    </div>
+                                    <div class="feature-item">
+                                        <i class="fas fa-key"></i>
+                                        <h5>VPN Configuration</h5>
+                                        <p>IPSec, SSL VPN, site-to-site connectivity</p>
+                                    </div>
+                                    <div class="feature-item">
+                                        <i class="fas fa-bug"></i>
+                                        <h5>IPS & Antivirus</h5>
+                                        <p>Intrusion prevention, malware protection, signatures</p>
+                                    </div>
+                                    <div class="feature-item">
+                                        <i class="fas fa-globe"></i>
+                                        <h5>Web Filtering</h5>
+                                        <p>URL filtering, content filtering, application blocking</p>
+                                    </div>
+                                </div>
+                                <div class="certification-info">
+                                    <h5>🏆 Target Sertifikasi:</h5>
+                                    <div class="cert-progress">
+                                        <span class="cert-item">NSE 4 FortiGate Security <span class="progress-badge">In Progress</span></span>
+                                        <span class="cert-item">NSE 3 FortiGate Associate <span class="progress-badge completed">Completed</span></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Keamanan Jaringan Skill Card -->
+                <div class="skill-card">
+                    <div class="skill-card__header" onclick="toggleSkill('security')">
+                        <div class="skill-card__icon">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                        <h3 class="skill-card__title">Keamanan Jaringan</h3>
+                        <i class="skill-card__toggle fas fa-chevron-down" id="security-toggle"></i>
+                    </div>
+                    <div class="skill-card__content" id="security-content">
+                        <div class="skill-bar">
+                            <div class="skill-bar__progress" data-width="78%"></div>
+                        </div>
+                        <div class="skill-details">
+                            <h4>🔐 Cybersecurity & Network Security</h4>
+                            <div class="skill-html-content">
+                                <div class="security-tools">
+                                    <h5>🛠️ Tools yang dikuasai:</h5>
+                                    <div class="tools-grid">
+                                        <span class="tool-badge">Nmap</span>
+                                        <span class="tool-badge">Wireshark</span>
+                                        <span class="tool-badge">Metasploit</span>
+                                        <span class="tool-badge">Burp Suite</span>
+                                        <span class="tool-badge">Nessus</span>
+                                        <span class="tool-badge">OWASP ZAP</span>
+                                    </div>
+                                </div>
+                                <div class="methodology">
+                                    <h5>📚 Metodologi yang dipelajari:</h5>
+                                    <ul class="method-list">
+                                        <li><strong>OWASP Top 10</strong> - Web application vulnerabilities</li>
+                                        <li><strong>PTES</strong> - Penetration Testing Execution Standard</li>
+                                        <li><strong>NIST Framework</strong> - Cybersecurity framework</li>
+                                        <li><strong>ISO 27001</strong> - Information security management</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Informatika Skill Card -->
+                <div class="skill-card">
+                    <div class="skill-card__header" onclick="toggleSkill('informatika')">
+                        <div class="skill-card__icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3 class="skill-card__title">Informatika</h3>
+                        <i class="skill-card__toggle fas fa-chevron-down" id="informatika-toggle"></i>
+                    </div>
+                    <div class="skill-card__content" id="informatika-content">
+                        <div class="skill-bar">
+                            <div class="skill-bar__progress" data-width="85%"></div>
+                        </div>
+                        <div class="skill-details">
+                            <h4>💻 Programming & Development</h4>
+                            <div class="skill-html-content">
+                                <div class="programming-languages">
+                                    <h5>🚀 Bahasa Pemrograman:</h5>
+                                    <div class="lang-grid">
+                                        <div class="lang-item">
+                                            <i class="fab fa-python"></i>
+                                            <span>Python</span>
+                                            <div class="mini-progress"><div style="width: 90%"></div></div>
+                                        </div>
+                                        <div class="lang-item">
+                                            <i class="fab fa-java"></i>
+                                            <span>Java</span>
+                                            <div class="mini-progress"><div style="width: 85%"></div></div>
+                                        </div>
+                                        <div class="lang-item">
+                                            <i class="fab fa-js-square"></i>
+                                            <span>JavaScript</span>
+                                            <div class="mini-progress"><div style="width: 80%"></div></div>
+                                        </div>
+                                        <div class="lang-item">
+                                            <i class="fab fa-php"></i>
+                                            <span>PHP</span>
+                                            <div class="mini-progress"><div style="width: 75%"></div></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="frameworks">
+                                    <h5>⚡ Framework & Database:</h5>
+                                    <div class="framework-list">
+                                        <span class="fw-badge">Django</span>
+                                        <span class="fw-badge">Laravel</span>
+                                        <span class="fw-badge">React</span>
+                                        <span class="fw-badge">MySQL</span>
+                                        <span class="fw-badge">PostgreSQL</span>
+                                        <span class="fw-badge">MongoDB</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cloud Computing Skill Card -->
+                <div class="skill-card">
+                    <div class="skill-card__header" onclick="toggleSkill('cloud')">
+                        <div class="skill-card__icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <h3 class="skill-card__title">Cloud Computing</h3>
+                        <i class="skill-card__toggle fas fa-chevron-down" id="cloud-toggle"></i>
+                    </div>
+                    <div class="skill-card__content" id="cloud-content">
+                        <div class="skill-bar">
+                            <div class="skill-bar__progress" data-width="75%"></div>
+                        </div>
+                        <div class="skill-details">
+                            <h4>☁️ Cloud Services & DevOps</h4>
+                            <div class="skill-html-content">
+                                <div class="cloud-providers">
+                                    <h5>🌐 Cloud Platforms:</h5>
+                                    <div class="provider-grid">
+                                        <div class="provider-item">
+                                            <i class="fab fa-aws"></i>
+                                            <h6>Amazon AWS</h6>
+                                            <p>EC2, S3, RDS, Lambda, VPC</p>
+                                        </div>
+                                        <div class="provider-item">
+                                            <i class="fab fa-google"></i>
+                                            <h6>Google Cloud</h6>
+                                            <p>Compute Engine, Cloud Storage, BigQuery</p>
+                                        </div>
+                                        <div class="provider-item">
+                                            <i class="fab fa-microsoft"></i>
+                                            <h6>Microsoft Azure</h6>
+                                            <p>Virtual Machines, Storage, SQL Database</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="devops-tools">
+                                    <h5>🔧 DevOps & Containerization:</h5>
+                                    <ul class="devops-list">
+                                        <li><i class="fab fa-docker"></i> Docker - Container management</li>
+                                        <li><i class="fas fa-ship"></i> Kubernetes - Container orchestration</li>
+                                        <li><i class="fas fa-code-branch"></i> Git & GitHub - Version control</li>
+                                        <li><i class="fas fa-cogs"></i> Terraform - Infrastructure as Code</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Development Skill Card -->
+                <div class="skill-card">
+                    <div class="skill-card__header" onclick="toggleSkill('game')">
+                        <div class="skill-card__icon">
+                            <i class="fas fa-gamepad"></i>
+                        </div>
+                        <h3 class="skill-card__title">Game Development</h3>
+                        <i class="skill-card__toggle fas fa-chevron-down" id="game-toggle"></i>
+                    </div>
+                    <div class="skill-card__content" id="game-content">
+                        <div class="skill-bar">
+                            <div class="skill-bar__progress" data-width="70%"></div>
+                        </div>
+                        <div class="skill-details">
+                            <h4>🎮 Game Development & Design</h4>
+                            <div class="skill-html-content">
+                                <div class="game-engines">
+                                    <h5>🎯 Game Engines & Tools:</h5>
+                                    <div class="engine-grid">
+                                        <div class="engine-item">
+                                            <i class="fab fa-unity"></i>
+                                            <h6>Unity 3D</h6>
+                                            <p>2D/3D game development, C# scripting</p>
+                                        </div>
+                                        <div class="engine-item">
+                                            <i class="fas fa-cube"></i>
+                                            <h6>Unreal Engine</h6>
+                                            <p>Blueprint visual scripting, level design</p>
+                                        </div>
+                                        <div class="engine-item">
+                                            <i class="fas fa-mobile-alt"></i>
+                                            <h6>Mobile Games</h6>
+                                            <p>Android & iOS game development</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="game-projects">
+                                    <h5>🏆 Game Projects:</h5>
+                                    <div class="project-showcase">
+                                        <div class="game-project">
+                                            <h6>"Cyber Defense" - Tower Defense Game</h6>
+                                            <p>Unity-based cybersecurity themed game dengan 10+ level</p>
+                                        </div>
+                                        <div class="game-project">
+                                            <h6>"Network Runner" - Endless Runner</h6>
+                                            <p>Mobile game dengan tema jaringan komputer</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section with Certificate Upload -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">Pengalaman Magang / PKL</h2>
+            <div class="experience__content">
+                
+                <!-- Game Lab Experience -->
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <div class="experience-icon">
+                            <i class="fas fa-gamepad"></i>
+                        </div>
+                        <div class="experience-info">
+                            <h3 class="experience-title">Game Lab Indonesia</h3>
+                            <p class="experience-period">Februari 2024 - Mei 2024</p>
+                            <p class="experience-position">Mobile Game Developer Intern</p>
+                        </div>
+                    </div>
+                    <div class="experience-description">
+                        <p>Mengembangkan game mobile menggunakan Unity Engine dengan fokus pada educational games 
+                        dan gamification. Bertanggung jawab dalam implementasi gameplay mechanics, UI/UX design, 
+                        dan optimization untuk platform Android.</p>
+                        
+                        <h4>📋 Aktivitas yang dilakukan:</h4>
+                        <ul class="activity-list">
+                            <li>Develop 3 educational mobile games menggunakan Unity & C#</li>
+                            <li>Implementasi system achievement dan leaderboard</li>
+                            <li>Optimasi performance game untuk low-end devices</li>
+                            <li>Kolaborasi dengan tim designer untuk UI/UX implementation</li>
+                            <li>Testing dan debugging untuk ensuring quality game</li>
+                        </ul>
+                        
+                        <h4>🚀 Teknologi yang digunakan:</h4>
+                        <div class="tech-stack">
+                            <span class="tech-badge">Unity 3D</span>
+                            <span class="tech-badge">C#</span>
+                            <span class="tech-badge">Android Studio</span>
+                            <span class="tech-badge">Firebase</span>
+                            <span class="tech-badge">Git</span>
+                            <span class="tech-badge">Photoshop</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Certificate Upload for Game Lab -->
+                    <div class="certificate-upload-section">
+                        <h4>📜 Upload Sertifikat PKL:</h4>
+                        <div class="upload-container">
+                            <input type="file" id="gamelab-cert" accept="image/*,.pdf" onchange="uploadCertificate('gamelab-cert', 'gamelab-preview')">
+                            <label for="gamelab-cert" class="upload-btn">
+                                <i class="fas fa-upload"></i> Pilih File Sertifikat
+                            </label>
+                            <div id="gamelab-preview" class="certificate-preview"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Add Experience Button -->
+                <div class="add-experience">
+                    <button class="btn btn--secondary" onclick="addNewExperience()">
+                        <i class="fas fa-plus"></i> Tambah Pengalaman Baru
+                    </button>
+                </div>
+
+                <!-- Dynamic Experience Container -->
+                <div id="dynamic-experiences"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Gallery Section -->
+    <section id="certificates" class="certificates">
+        <div class="container">
+            <h2 class="section-title">Sertifikat yang Didapat</h2>
+            
+            <!-- Upload New Certificate -->
+            <div class="certificate-upload-main">
+                <div class="upload-form">
+                    <h3>📤 Upload Sertifikat Baru</h3>
+                    <div class="form-group">
+                        <label for="cert-name">Nama Sertifikat:</label>
+                        <input type="text" id="cert-name" placeholder="Contoh: Mikrotik MTCNA">
+                    </div>
+                    <div class="form-group">
+                        <label for="cert-issuer">Penerbit:</label>
+                        <input type="text" id="cert-issuer" placeholder="Contoh: Mikrotik Academy">
+                    </div>
+                    <div class="form-group">
+                        <label for="cert-date">Tanggal Diterbitkan:</label>
+                        <input type="date" id="cert-date">
+                    </div>
+                    <div class="form-group">
+                        <label for="cert-file">File Sertifikat:</label>
+                        <input type="file" id="cert-file" accept="image/*,.pdf" onchange="previewNewCert()">
+                        <label for="cert-file" class="upload-btn-secondary">
+                            <i class="fas fa-camera"></i> Pilih Gambar/PDF
+                        </label>
+                    </div>
+                    <div id="new-cert-preview" class="new-cert-preview"></div>
+                    <button class="btn btn--primary" onclick="addCertificate()">
+                        <i class="fas fa-plus"></i> Tambah Sertifikat
+                    </button>
+                </div>
+            </div>
+
+            <!-- Certificates Gallery -->
+            <div class="certificates-gallery" id="certificates-gallery">
+                <!-- Default Certificates -->
+                <div class="certificate-item">
+                    <div class="certificate-image">
+                        <i class="fas fa-certificate"></i>
+                        <p>Upload sertifikat pertama Anda</p>
+                    </div>
+                    <div class="certificate-info">
+                        <h4>Sertifikat akan muncul di sini</h4>
+                        <p>Gunakan form di atas untuk menambah sertifikat</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Kontak</h2>
+            <p class="contact__description">Mari terhubung dengan saya melalui platform berikut:</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__social">
+                    <a href="mailto:azmi.rbn2209@gmail.com" class="social-link">
+                        <i class="fas fa-envelope social-link__icon"></i>
+                        <span>Email</span>
+                    </a>
+                    <a href="https://www.linkedin.com/notifications/?filter=all" class="social-link" target="_blank">
+                        <i class="fab fa-linkedin social-link__icon"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="https://instagram.com/mirobb_az" class="social-link" target="_blank">
+                        <i class="fab fa-instagram social-link__icon"></i>
+                        <span>Instagram</span>
+                    </a>
+                    <a href="https://wa.me/6282125268021" class="social-link" target="_blank">
+                        <i class="fab fa-whatsapp social-link__icon"></i>
+                        <span>WhatsApp</span>
+                    </a>
+                </div>
+                <div class="footer__copyright">
+                    <p>&copy; 2024 Nama Lengkap. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
